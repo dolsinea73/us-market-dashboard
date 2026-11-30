@@ -1,13 +1,13 @@
 {
-  "updated_kst": "2026-11-30 10:21",
+  "updated_kst": "2026-11-30 20:29",
   "metrics": {
     "nasdaq": {
       "value": "24,129.50",
       "note": "전일 대비 +2.31% · Yahoo Finance"
     },
     "vix": {
-      "value": "23.81",
-      "note": "전일 대비 -11.16% · Yahoo Finance"
+      "value": "23.44",
+      "note": "전일 대비 -1.55% · Yahoo Finance"
     },
     "sp500": {
       "value": "7,297.49",
