@@ -1,32 +1,32 @@
 {
-  "updated_kst": "2026-12-07 16:56",
+  "updated_kst": "2026-12-08 06:48",
   "metrics": {
     "nasdaq": {
-      "value": "24,186.78",
-      "note": "전일 대비 -2.37% · Yahoo Finance"
+      "value": "23,826.04",
+      "note": "전일 대비 -1.49% · Yahoo Finance"
     },
     "vix": {
-      "value": "21.67",
-      "note": "전일 대비 +17.39% · Yahoo Finance"
+      "value": "23.26",
+      "note": "전일 대비 +7.34% · Yahoo Finance"
     },
     "sp500": {
-      "value": "7,297.07",
-      "note": "전일 대비 -1.47% · Yahoo Finance"
+      "value": "7,222.54",
+      "note": "전일 대비 -1.02% · Yahoo Finance"
     },
     "us10y": {
-      "value": "5.02%",
-      "note": "전일 대비 -1.06% · Yahoo Finance"
+      "value": "5.00%",
+      "note": "전일 대비 -0.36% · Yahoo Finance"
     },
     "ema20": {
-      "value": "24,582.13",
-      "note": "종가 대비 -1.61% · 나스닥 20일 EMA"
+      "value": "24,510.12",
+      "note": "종가 대비 -2.79% · 나스닥 20일 EMA"
     },
     "oscillator": {
-      "value": "122.12",
+      "value": "81.51",
       "note": "MACD(12,26,9) 히스토그램 · 나스닥"
     },
     "rsi14": {
-      "value": "44.43",
+      "value": "41.59",
       "note": "70 이상 과매수 / 30 이하 과매도"
     }
   }
