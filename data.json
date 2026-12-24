@@ -1,13 +1,13 @@
 {
-  "updated_kst": "2026-12-24 14:59",
+  "updated_kst": "2026-12-24 22:42",
   "metrics": {
     "nasdaq": {
       "value": "25,028.96",
       "note": "전일 대비 +1.14% · Yahoo Finance"
     },
     "vix": {
-      "value": "15.68",
-      "note": "전일 대비 -9.63% · Yahoo Finance"
+      "value": "15.49",
+      "note": "전일 대비 -1.21% · Yahoo Finance"
     },
     "sp500": {
       "value": "7,378.44",
@@ -15,7 +15,7 @@
     },
     "us10y": {
       "value": "5.03%",
-      "note": "전일 대비 +0.34% · Yahoo Finance"
+      "note": "전일 대비 +0.04% · Yahoo Finance"
     },
     "ema20": {
       "value": "24,333.01",
